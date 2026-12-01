@@ -226,7 +226,7 @@ export function DemoShelf() {
   const changeableDemo = getProjectDemoById("changeable")!;
   const gptBuilderDemo = getProjectDemoById("gptBuilderPro")!;
   const appDemos = [
-    getProjectDemoById("skimless"),
+    getProjectDemoById("calleGuiri"),
     getProjectDemoById("canimate"),
     getProjectDemoById("degpt"),
   ].filter((d): d is ProjectDemo => Boolean(d));
@@ -432,7 +432,7 @@ export function DemoShelf() {
             </article>
           </div>
 
-          {/* Second Row: 3 Shipped Apps (Skimless, Canimate, DeGPT) */}
+          {/* Second Row: 3 Shipped Apps (Calle Guiri, Canimate, DeGPT) */}
           <motion.div
             id="independent-apps"
             className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-3"
