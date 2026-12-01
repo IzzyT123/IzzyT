@@ -58,6 +58,9 @@ export const site = {
     degpt: "https://degpt.app",
     canimate: "https://canimate.com",
     skimless: "https://skimless.com",
+    calleGuiriYoutube: "https://www.youtube.com/channel/UCcN5pZzF_ofPQGgWQQFRTRQ",
+    calleGuiriInstagram: "https://www.instagram.com/calleguiri/",
+    calleGuiriTiktok: "https://www.tiktok.com/@calleguiri",
   },
 
   now: {
@@ -167,6 +170,30 @@ export const site = {
     intro:
       "Monthly public builds and side projects—ship, learn, write up. Each link goes to the live product or a short write-up.",
     items: [
+      {
+        id: "calle-guiri",
+        slug: "calle-guiri",
+        name: "Calle Guiri",
+        period: "Nov 2026",
+        sortDate: "2026-11-08",
+        summary:
+          "A short-video course in Spanish from Spain, for English speakers. Every video is made with code and AI voices, and it posts one a day on YouTube, Instagram, TikTok and Facebook.",
+        body: `Calle Guiri started as a way to help my own Spanish stick. I'm learning Spanish from Spain, languages have never come easily to me, and I'd just found I could make motion videos with code and voiceovers with text-to-speech. So I made one video for myself. It helped, so I made more.
+
+Then it grew. I used AI to research how well-known courses teach Spanish to English speakers and how people learn best from video, tested a few designs, and planned a first course: 40 short videos at A1.1 level. It seemed a shame not to share them, so on 8 November I put them on YouTube, Instagram, TikTok and a Facebook Page, one a day at 18:00 UK time.
+
+Each lesson follows the same pattern: Míralo, Dilo, Úsalo (see it, say it, use it). A drawn cast of neighbours on one street in Spain teaches the phrases, and every video ends with a chart worth saving. Everything is built with code in Remotion, with ElevenLabs voices. No AI video models.
+
+Most of the running is automated. Scheduled tasks post each episode with its own cover, title and caption, reply to comments, and read the numbers from each platform every evening into a dashboard. A weekly review turns those numbers into one change to test in the next batch of videos, such as a new hook or where the answer lands. The full course is planned from A1.1 to C2.2, which is 240 videos.
+
+I wrote more about how it started in [Human Intelligence](/blog/human-intelligence).
+
+Follow along on [Instagram](https://www.instagram.com/calleguiri/), [YouTube](https://www.youtube.com/channel/UCcN5pZzF_ofPQGgWQQFRTRQ) or [TikTok](https://www.tiktok.com/@calleguiri).`,
+        urlKey: "calleGuiriInstagram" as const,
+        demoId: "calleGuiri",
+        tags: ["video", "language learning", "automation", "remotion"],
+        monthly: false,
+      },
       {
         id: "skimless",
         slug: "skimless",
@@ -1300,6 +1327,24 @@ The next advantage will be less about producing software at all. More people wil
         src: `/demos/gpt-builder-pro.mp4${DEMO_MP4_CACHE}`,
         poster: "/demos/gpt-builder-pro-poster.png",
         alt: "Short screen recording of GPT Builder Pro in ChatGPT.",
+      },
+    },
+    {
+      id: "calleGuiri",
+      eyebrow: "Side project · Nov 2026",
+      title: "Calle Guiri",
+      experimentSlug: "calle-guiri",
+      statsLine: "40-episode A1.1 course · 240 planned · a new lesson every day",
+      proofLine:
+        "Spanish from Spain for English speakers, in short videos. Made with code and AI voices, posted daily on four platforms, with a dashboard that feeds the numbers back into the next videos.",
+      hrefKey: "calleGuiriInstagram",
+      ctaLabel: "@calleguiri",
+      secondaryLink: { hrefKey: "calleGuiriYoutube", label: "YouTube" },
+      media: {
+        kind: "video",
+        src: `/demos/calle-guiri-demo.mp4${DEMO_MP4_CACHE}`,
+        poster: "/demos/calle-guiri-poster.png",
+        alt: "Three Calle Guiri lesson videos playing side by side.",
       },
     },
     {
