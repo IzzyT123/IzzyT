@@ -218,6 +218,132 @@ The initial shape is a free weekday audio brief, with paid tiers for more source
       "Occasional notes on shipping AI products, tooling, and what I learn from monthly builds.",
     items: [
       {
+        id: "human-intelligence",
+        slug: "human-intelligence",
+        title: "Human Intelligence",
+        date: "2026-12-01",
+        excerpt:
+          "AI is making building cheap, so what's getting harder to copy is people: their trust, their know-how and their character. Notes from two thirds of Web Summit, why skills beat agents on adoption, AI as my hype man, and the Spanish channel I accidentally started one weekend.",
+        body: `Last month, in Non-Linear Intelligence, I wrote about the gaps AI fills, and why people who think differently from it, or who know a lot about something, might have the most to gain.
+
+November was a busy one. I went to Web Summit, or at least two thirds of it. I accidentally started a Spanish learning channel. And I noticed just how many of my own gaps I've quietly handed over to AI.
+
+When I read back through my notes, the same idea kept coming up. AI is making building cheap. What's getting more valuable is the stuff that's hard to copy: people, their trust, their know-how and their character.
+
+## Web Summit, minus a day
+
+Day 2 of Web Summit was cancelled because of Storm Charles. The Portuguese government advised against it, with flooding and high winds on the way, so I spent the day I'd planned to run between stages writing up day 1 instead.
+
+I went last year too, and the theme then was that people were the bottleneck for AI. The tech was ready, but organisations weren't.
+
+This year it felt like people might be the moat instead. I wrote about this on LinkedIn at the time, so I'll keep it short. Atlassian's Mike Cannon-Brookes said "our moat is our people" on the main stage. Upwork's Hayden Brown talked about people who work with AI earning more, and AI agents hiring people for the parts they can't do. Glean's Arvind Jain said the hard part is giving AI the context of someone who's done the job for years. The marketing talks said people follow people for their character and their humour. And trust came up again and again.
+
+Day 3 went ahead, and it felt a bit different. I bought a Plaud pendant so I could record the talks instead of scribbling notes, which meant I could actually listen for once.
+
+The creative talks kept coming back to lived experience. The best thing you can do for your creativity with AI is go and live your life, then pull from that. Good stories come from things that actually happened to you. One speaker worried that the bad outcome is people not using their brains.
+
+I hear that worry a lot. My honest take is that everyone seems to think everyone else will stop using their brain. I wrote last month about what I've stopped remembering and what I do more of instead, so I won't go over it again. But I've never met anyone who says they'll personally stop thinking.
+
+There were also robots walking around the venue as if they were attendees. Nobody seemed quite sure whether to make eye contact or offer them a business card.
+
+## Agents need a name badge
+
+The talk that stuck with me most was from GoDaddy's CEO.
+
+His point was that humans on the internet are mostly anonymous, but machines never were. Websites have domain names, IP addresses and certificates, so when you go to your bank's website you can trust it's really your bank. That simple setup is a big part of why the web grew so quickly.
+
+He thinks agents are at the same crossroads. Do we treat them like people and let them stay anonymous? Or like machines, and make them identifiable? GoDaddy has picked identifiable. Register an agent under a domain name and you can check who it belongs to, and even what it's allowed to do, like spend up to $100.
+
+It makes a lot of sense. I also noticed that GoDaddy sells domain names, so it's fair to say they have a horse in this race. If agents don't get tied to the domain system, something else will do that job, and they risk being replaced.
+
+Either way, it links back to something I wrote in August, that the next user of software will be an agent, and last month, that the next buyer might be too. If agents are going to use and buy things for us, we need to be able to trust them. It's the same theme as the rest of Web Summit. Trust is hard to copy, for people and for agents.
+
+The note I scribbled during the talk: agents could build up a trust score through jobs done well, and the ones trusted early would get found more. A bit like reviews, but for agents.
+
+## Skills, not agents
+
+Something that's become clearer to me this month is that the biggest win of skills over agents is adoption.
+
+An agent is something a person has to choose to go and use instead of what they normally do. A skill gets picked up automatically in a Claude chat, and now in Copilot too. So as long as someone already uses chat, nothing about what they do changes. Only the result does.
+
+I think more AI should be designed this way. Useful tools are good. Useful tools that don't ask anyone to change how they work are much better. Anyone who has tried to get a team to adopt a new tool knows how big a difference that is.
+
+It also brings the subject matter expert back in. In my first post I wrote about experts becoming builders, and skills might be the easiest way in. The person who knows the work writes down how it should be done, and everyone who uses chat benefits without having to think about it. If the expert isn't comfortable with AI yet, pair them with someone who is and who speaks the same language, in work terms rather than Spanish.
+
+## The first 80%
+
+Last month I admitted that finishing things is one of my weak spots. I've found a way round it that I didn't expect.
+
+When agents do the first 80% of a task, I'm really driven to do the last 20% properly. Something about seeing it nearly done makes me want to get it over the line. So I give agents the first 80% of lots of tasks, and I finish far more of them than I used to.
+
+I treat them a bit like very efficient interns. They don't do the whole job, but they get me to the part where I'm useful. They also never ask where the good coffee is.
+
+## The confidence comes from Claude
+
+Since reading Alex Karp's comment that I mentioned last month, I've started noticing how much I use AI to fill my gaps.
+
+When you're young, it's good to try lots of things and find out what you're good at and what you enjoy. That's arguably when you don't want AI doing things for you, because it narrows what you try.
+
+As you get older you study fewer subjects, then one, then you get a job and specialise. Specialising is how you get ahead, but it usually leaves gaps elsewhere. Well, it does if you're like me. That's where AI fits.
+
+It turns out I've got lots of gaps, so I'm using AI for a lot.
+
+I'm a very bad multi-tasker, so meeting transcripts with a Claude connector have been life-changing. I can be present in a meeting and still catch everything. I'm good with Excel, but I'm not sure I need to be any more. AI has that covered, so maybe I can make room for something else.
+
+So I'm becoming a generalist again, but one who can still go deep on one or two things.
+
+The bigger change is confidence. I've found myself telling people that Claude is my hype man. I ask whether we can do something, it tells me we can, and then I do it, because why not. Last month I wrote about imposter syndrome keeping people who think differently quiet. For me, it's mostly gone. Some of that is AI's natural optimism, which I've learned to take with a pinch of salt. But mostly it's that trying things has become so cheap that being wrong doesn't really matter.
+
+## Calle Guiri
+
+The clearest example of all this happened over one weekend.
+
+I'm trying to learn Spanish, and languages have never come easily to me. I can now make motion videos with code and voiceovers with text-to-speech, so I thought, why not make a video to help me learn? I made one and it helped. I think putting in a bit of work and owning it made the content matter more, so my brain actually bothered to take it in.
+
+Then it grew, as these things do.
+
+I used AI to research well-respected courses for English speakers learning Spanish, and how people learn best from video. I tested a few designs and came up with a name, Calle Guiri, and a tagline: Spanish from Spain for English speakers. Then I asked AI to plan and make the first course, 40 short videos at A1.1 level.
+
+Once I had 40 videos, it seemed a shame not to share them. So I set up YouTube, Instagram and TikTok channels, and had AI upload the first five and schedule the rest, one a day on each platform. I figured I could follow my own account and watch one a day, and if anyone else found them useful, they could follow along too.
+
+Then I asked AI to plan the full course, from A1.1 to C2.2. That's 240 videos. Scheduled tasks now make a video and thumbnail each day, upload them with a title and description, and reply to comments three times a day. I also built a dashboard that tracks how each platform is doing and feeds that back to the AI daily and weekly, so the videos can get better over time.
+
+In the first 12 hours it got about 700 views, 15 likes, 3 saves, 1 share and 1 follower. I'm choosing to believe the follower wasn't me.
+
+A few days later, the marketing talks at Web Summit said the same thing. Don't let perfection get in the way of progress. Make 100 videos and keep iterating until something works. I'd already signed up for 240.
+
+## Build for yourself
+
+I think the best things to build are things you actually need or want yourself. That way you can't really lose.
+
+At worst, Calle Guiri helps me learn Spanish, and I learn about making content and marketing along the way. At best, I get all of that plus a community of people with the same goal. Maybe it makes money one day, but that doesn't need to be the point. A community is worth a lot in other ways.
+
+I've written about demos over memos since my first post. This is the same idea, pointed at yourself. Instead of spending time working out what would be best, build it, put it out there, see what people think, learn and build more. Building is now so cheap that nobody has to be interested for it to be worth doing. If they are, that's a bonus.
+
+It also ties back to Web Summit. If building is cheap for everyone, a product on its own isn't much of a moat. One talk said that when features are easy to copy, brand matters more, including being clear about what you're not. People follow people. Building things you genuinely care about, in public, seems like a good way to give them something to follow.
+
+## A couple of half-formed ideas
+
+Two things I haven't worked out yet.
+
+The first is reverse GEO. Lots of people are now trying to get AI to recommend their product, mostly through listicles and Reddit threads. I've been wondering whether the same approach could protect a first-mover advantage. If other builders' agents research a business idea and keep finding articles saying the idea doesn't work, maybe they move on to something else. I know it sounds a bit anti-competitive, and it sits close to the line I mentioned last month between writing for AI and trying to trick it. I'm honestly not sure whether it would work, or whether people are already doing it. If you know, I'd love to hear.
+
+The second is open source versus frontier models. Revolut cut its AI spend by 90% by moving to open source models. That deserves a post of its own, so it might be next month's.
+
+And one last thing. I've been toying with writing posts that deliberately use AI tells, like "it's not X, it's Y", to see if they somehow come across as more human. It's not a strategy, it's a cry for help.
+
+## Where this leaves me
+
+So here's where November lands.
+
+AI keeps making building cheaper. I made 40 videos and a whole channel in a weekend, which would have been a silly idea two years ago. When anyone can build, what's hard to copy is people. The expert who writes the skill. The person whose character people want to follow. The trust that makes someone, or some agent, worth dealing with.
+
+For me, AI fills the gaps, does the first 80% and hypes me up enough to try things. What it can't do is decide what's worth building, or care whether I learn Spanish.
+
+Last month I said this blog is my way of showing my working. This month, the working includes 240 Spanish videos. If you see me on TikTok, be kind. Or better still, learn some Spanish with me.`,
+        tags: ["ai", "work", "building"],
+      },
+      {
         id: "non-linear-intelligence",
         slug: "non-linear-intelligence",
         title: "Non-Linear Intelligence",
