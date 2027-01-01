@@ -245,6 +245,124 @@ The initial shape is a free weekday audio brief, with paid tiers for more source
       "Occasional notes on shipping AI products, tooling, and what I learn from monthly builds.",
     items: [
       {
+        id: "coded-intelligence",
+        slug: "coded-intelligence",
+        title: "Coded Intelligence",
+        date: "2027-01-01",
+        excerpt:
+          "Anthropic got ahead by concentrating on code, and I think every company should make a smaller version of the same bet. Notes on everything being code, optimising the whole iteration loop, giving people the result before the process change, models that can now hear, and seven predictions for 2027.",
+        body: `Last month, in Human Intelligence, I wrote that AI is making building cheap, and that what's getting harder to copy is people: their trust, their know-how and their character.
+
+Most of my December went on new work with large organisations, and I'm starting to understand how they work on the inside. But when I sat down on New Year's Eve to write up the year, one idea kept pushing to the front. Everything is code. Or at least, everything could be.
+
+So this one is about code, speed and trust, with a few predictions for 2027 at the end that I fully expect to be wrong about in interesting ways.
+
+## Everything is code
+
+My guess is that everything digital will end up being made with code.
+
+I think a big part of how Anthropic got ahead is that they concentrated on code. They had a tiny compute budget compared to OpenAI, so they couldn't train for everything at once. What they seem to have realised is that if a model gets really good at writing code, it gets good at producing almost everything else too, because code can make nearly anything digital. Code is also a much more consistent and controllable way of making things than asking AI to generate them directly. So they could put their resources into getting better at one thing, and that one thing made them better at everything.
+
+I think that's what every company needs to do right now.
+
+There's a lot of noise around AI. There has been for a long time and there will be for a long time to come. Plenty of people will tell you how bad AI is at writing, or images, or video, or whatever they tried last week. But I don't hear many people saying it's bad at writing code. And as time goes on, more and more things can be produced with code.
+
+## Code as a paintbrush
+
+I wasn't an engineer before AI, so I used to think code had quite limited uses. You used it to build apps and websites, and that was about it.
+
+What changed my mind was friends of mine in the world of generative art. They showed me that code was a tool like any other, and that you could use it like a paintbrush if you wanted to. That opened my eyes to how many different things code could be used for.
+
+Now most of my work is using AI to write code that automates tasks and workflows, and produces documents and other outputs for organisations with complicated processes. The Spanish channel I wrote about last month is the same idea at home. Every video is made with code, which is a sentence I would not have understood two years ago.
+
+## Optimise the whole loop
+
+If I had to pick one lesson from this year, it would be that speed is everything.
+
+I think everything should be looked at as an iteration loop. The military call it an OODA loop: observe, orient, decide, act, then go round again. Whatever you're trying to achieve, you'll do well if you can go round that loop faster than your competition.
+
+The important bit is that it's the full loop you should be optimising, not one step of it. Don't optimise for the quickest build if it's really slow to get feedback. And don't optimise for the fastest feedback if the thing itself is slow to build and change. The speed that matters is the time from idea to lesson, all the way round.
+
+This is where code really earns its place. Take video. You can arguably make better-looking videos with generative AI right now. But can you edit them easily? Not really. If one detail is wrong, you're often starting again and hoping. With a video made by code, I can change a word, a colour or the timing in seconds, for almost nothing. When you're trying to get better through lots of small changes, being able to edit is worth more than being impressive on the first go.
+
+So my rule now is to design around the shortest full loop, and that usually means using code instead of other kinds of generative AI. Then I just build. I try not to overthink it. Build, learn, apply what I learned, and go again.
+
+The last step is getting AI and agents to speed up the loop itself, and to automate as much of my own process as possible. That's partly about saving time. It's also about motivation. When more of the process runs itself, it's much easier to keep doing the things that compound.
+
+## Build before the models are ready
+
+Sam Altman has talked about building things that will get better as the models get better. For me, that means building things that better coding will improve.
+
+So I try to get jobs done with code, or make the thing with code, even when the models aren't quite there yet. They will be. And if you've already built it before the models can do it well, you get a window where you're ahead of everyone else the moment they can.
+
+This is what I've been doing, and I'm going to keep doing it. I push AI at things it can't quite do yet, so that when it can, I'm already there. It's a bit like queueing outside the shop before it opens. Slightly embarrassing, but you do get in first.
+
+## The work is mostly talking
+
+This month I started working with a very large organisation on a big transformation, and I noticed how the time splits.
+
+Most of the time goes on consulting and communicating. The actual work is much faster. First we have to build trust in the new way of doing things. Then, once we've shown what can be done with AI and what's in it for each person, we can spend more of our time building.
+
+Trust is the hard part, and for a reason I hadn't fully appreciated. A lot of people in large organisations have been burned already. Previous suppliers sold them generative AI tools that gave poor results once they were in the hands of people who weren't used to working with AI. So when I turn up talking about AI, some people have every reason to be sceptical. I'd be sceptical too.
+
+It links back to last month's post. If trust is hard to copy, it's also hard to rebuild once someone else has spent it. So the early weeks go on proving what can be done, and showing each person what's in it for them, before the building really starts.
+
+## Give people the result first
+
+The other thing I've noticed with large organisations is that everyone wants to get their data right before they start with AI.
+
+It makes sense on paper. Good data in, good results out. The problem is that fixing data introduces a lot of change, and the biggest bottleneck to AI adoption is change resistance. People don't like a lot of change. Unless there's serious change management behind it, they'll usually drift back to their old processes.
+
+But there's another way round change resistance. You can give people the end result without asking them to change how they work.
+
+I wrote last month about skills beating agents on adoption, so I won't repeat it all. The short version is that a skill gets picked up in the chat people already use. They don't need to remember what an agent is called, go to a new platform to find it, or learn what it can do.
+
+The same idea works with data. Inside an organisation, we can use skills and agents to do quite manual things with messy data, so that the outputs are still high quality and consistent. People get used to the better result. And that's the point where it becomes much easier to change the data, because they've already adopted the new outcome. If they don't go along with the data changes, they have to go back to the old, slow way of working, and nobody wants that once they've had the better version.
+
+So the order flips. Instead of fixing the data, then changing the process, then hoping people adopt it, you give people the result first and fix the data once they'd rather not go back.
+
+## Models with ears
+
+One smaller note from the month. OpenAI released GPT-6.3 Astra on 11 December, and it can take in audio and video directly, instead of having them turned into a transcript and a few still frames first. From what I've seen, it's very good at design, video and game development too.
+
+The part that got me is that it can effectively watch a video with the sound on. It can connect what's said with the tone, the timing, a background noise and what's happening on screen. For someone who makes videos with code, I think that will be massive going forward.
+
+I waited a long time for AI labs to give these models eyes. Now they have ears. To be clear, they don't actually hear anything. It's pattern-matching on numbers that came from a microphone, the same way they "see" images. But at some point I think they'll be able to take in the world in a way that looks a lot like how we do.
+
+## Everyone becomes a vibe coder
+
+I think 2027 will be the year that everyone becomes a vibe coder.
+
+I'm seeing the small jump from Claude Cowork to Claude Code happen much more often now. People are starting to realise what the models they already have access to can really do. Every big AI provider now has a coding agent, and most large organisations can now give their people access to one.
+
+That's why I think more employees should be buddied up with AI engineers, to solve problems and automate parts of their work together. It's the same two-in-a-box idea from my first post, with the AI engineer as the technical partner.
+
+## Seven predictions for 2027
+
+Since it's New Year, here are my guesses for the next twelve months. I'll look back at them this time next year, probably through my fingers.
+
+1. Videos made with code become the most common type of content on every social media platform.
+2. We get the first one-person unicorn. I know this has been predicted before, but I think those predictions were a year or two early. Dario Amodei said 2026, and one company came close, but as far as I can tell it technically has two employees.
+3. 5% of digital workers become vibe coders. People who have never written code will move from Cowork to coding, and the big companies that do this well will buddy them up with AI engineers.
+4. Skills beat agents at work. The AI people actually use will be the kind that fits into how they already work, with no new platform to visit and no agent name to remember.
+5. Companies stop waiting for perfect data before they start with AI. They'll give people a better end result first, then fix the data once nobody wants to go back to the old way.
+6. Large organisations move back to Microsoft for AI, through Copilot and Copilot Cowork.
+7. Anthropic at least doubles in value.
+
+## Where this leaves me
+
+So here's where December lands.
+
+The thing I'm most sure of is that code is the way in. Anthropic bet on it when they had far less to spend than their competitors, and it seems to have paid off. I think every company, and most people, should make a smaller version of the same bet. Try to get the job done with code, even before the models are fully ready, so you're already there when they are.
+
+Underneath that is speed, and the speed that counts is the whole loop, from idea to feedback to the next version. Code wins most of the time because it's so cheap to change.
+
+And none of it counts for much if people don't trust it or don't use it. So I'm trying to earn trust by proving what can be done, and to get adoption by giving people the better result first and asking them to change later.
+
+Last month I said AI was my hype man. This month it also got ears. If it starts telling me my videos sound great, I'll know it's still the hype man talking.`,
+        tags: ["ai", "code", "predictions"],
+      },
+      {
         id: "human-intelligence",
         slug: "human-intelligence",
         title: "Human Intelligence",
